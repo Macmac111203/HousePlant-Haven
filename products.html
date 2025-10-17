@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Houseplant Haven - Products</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/redux@4.2.1/dist/redux.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header id="header" class="modern-header">
+        <h1 class="modern-title">Houseplant Haven</h1>
+        <nav class="modern-nav">
+            <a href="products.html">Products</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main class="modern-main">
+        <h2 class="modern-subtitle">Our Houseplants</h2>
+        
+        <section class="modern-section">
+            <h3 class="modern-subheading">Easy Care Plants</h3>
+            <div class="modern-grid">
+                <div class="product modern-card">
+                    <img src="snakeplant.webp" alt="Snake Plant">
+                    <h4>Snake Plant</h4>
+                    <p>$15.00</p>
+                    <button class="add-to-cart modern-button" data-product='{"name": "Snake Plant", "price": 15, "thumbnail": "snakeplant.webp"}'>Add to Cart</button>
+                </div>
+                <div class="product modern-card">
+                    <img src="pothos.webp" alt="Pothos">
+                    <h4>Pothos</h4>
+                    <p>$10.00</p>
+                    <button class="add-to-cart modern-button" data-product='{"name": "Pothos", "price": 10, "thumbnail": "pothos.webp"}'>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="modern-section">
+            <h3 class="modern-subheading">Flowering Plants</h3>
+            <div class="modern-grid">
+                <div class="product modern-card">
+                    <img src="lily.webp" alt="Peace Lily">
+                    <h4>Peace Lily</h4>
+                    <p>$20.00</p>
+                    <button class="add-to-cart modern-button" data-product='{"name": "Peace Lily", "price": 20, "thumbnail": "lily.webp"}'>Add to Cart</button>
+                </div>
+                <div class="product modern-card">
+                    <img src="orchid.webp" alt="Orchid">
+                    <h4>Orchid</h4>
+                    <p>$25.00</p>
+                    <button class="add-to-cart modern-button" data-product='{"name": "Orchid", "price": 25, "thumbnail": "orchid.webp"}'>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="modern-section">
+            <h3 class="modern-subheading">Succulents</h3>
+            <div class="modern-grid">
+                <div class="product modern-card">
+                    <img src="vera.webp" alt="Aloe Vera">
+                    <h4>Aloe Vera</h4>
+                    <p>$12.00</p>
+                    <button class="add-to-cart modern-button" data-product='{"name": "Aloe Vera", "price": 12, "thumbnail": "vera.webp"}'>Add to Cart</button>
+                </div>
+                <div class="product modern-card">
+                    <img src="cactus.webp" alt="Cactus">
+                    <h4>Cactus</h4>
+                    <p>$8.00</p>
+                    <button class="add-to-cart modern-button" data-product='{"name": "Cactus", "price": 8, "thumbnail": "cactus.webp"}'>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- New Fixed Cart Button -->
+    <div id="fixed-cart" class="fixed-cart">
+        <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart (<span id="fixed-cart-count">0</span>)</a>
+    </div>
+</body>
+</html>
